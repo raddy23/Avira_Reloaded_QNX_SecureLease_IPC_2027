@@ -10,3 +10,13 @@ Windows PowerShell: `./test_host.ps1` (requires native g++). QNX SDP 8.0 configu
 
 ## Architecture
 See docs/architecture.md.
+
+## Native QNX Runtime Verification
+
+QNX 8.0 x86_64 native runtime smoke test: PASS.
+
+Demonstrates stale generation rejection.
+
+Actual shared memory and crash recovery integration are future work.
+
+See docs/native_qnx_test.txt for evidence.

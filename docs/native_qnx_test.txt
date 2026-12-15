@@ -1,9 +1,18 @@
-AVIRA RELOADED - QNX GLOBAL HACKATHON
-Project: Avira_Reloaded_QNX_SecureLease_IPC_2027
-Test date: 12/15/2026 23:06:23
-Platform: QNX 8.0 x86_64 VMware
+﻿Project: Avira_Reloaded_QNX_SecureLease_IPC_2027
+Developer: Rahul Dhapatkar
+Test date: December 15, 2026
+Platform: QNX 8.0.0
+Architecture: x86_64
+Environment: VMware
+Deployment: SCP
+Execution: Native QNX
 
-QNX qnx8 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+Observed output summary:
 initial=1 stale accepted=0 new generation=2
+
 Exit code: 0
-Native QNX runtime smoke test: PASS
+Native runtime smoke test: PASS
+
+Scope:
+Demonstrates stale generation rejection.
+Actual shared memory and crash recovery integration are future work.
