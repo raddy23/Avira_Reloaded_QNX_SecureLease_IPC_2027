@@ -1,0 +1,2 @@
+Linux container GCC host test; exit 0. Not QNX or Windows evidence.
+initial=1 stale accepted=0 new generation=2
