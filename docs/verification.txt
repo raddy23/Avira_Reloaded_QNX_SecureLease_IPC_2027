@@ -1,0 +1,16 @@
+AVIRA RELOADED - QNX GLOBAL HACKATHON
+Project: Avira_Reloaded_QNX_SecureLease_IPC_2027
+Tue Dec 15 17:18:46 UTC 2026
+
+=== Linux Host Compiler ===
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+=== Host Demonstration ===
+initial=1 stale accepted=0 new generation=2
+Execution exit code: 0
+
+=== QNX Binary Verification ===
+demo_qnx: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=94c2ba6b262f7bc5a9019776f2f274b4, with debug_info, not stripped
+-rwxrwxrwx 1 dhapatkar2021 dhapatkar2021 23K Dec 15 17:00 demo_qnx
+
+Native QNX runtime validation: Pending
